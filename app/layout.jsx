@@ -1,12 +1,10 @@
 import './globals.css';
-const site = process.env.NEXT_PUBLIC_SITE_URL;
-export const metadata = {
-  title: '14Beans | Aizawl, from above',
-  description: 'A rooftop café in College Veng, Aizawl. Coffee, comfort food, leafy terraces and the city lights of Mizoram.',
-  ...(site ? {metadataBase: new URL(site), alternates: {canonical: '/'}} : {}),
-  openGraph: {title: '14Beans | Aizawl, from above', description: 'Coffee, slow moments and a hillside that turns into a thousand lights.', type: 'website', ...(site ? {images: ['/images/night.jpg']} : {})},
-  robots: {index: false, follow: false},
+const site=process.env.NEXT_PUBLIC_SITE_URL;
+export const metadata={
+ title:'14beans — Rooftop café in Aizawl, Mizoram',
+ description:'Explore 14beans in College Veng, Aizawl: rooftop city views, coffee, matcha, sandwiches and sweet treats. Browse the menu and plan your visit.',
+ ...(site?{metadataBase:new URL(site),alternates:{canonical:'/'}}:{}),
+ openGraph:{title:'14beans | Good things come with a view',description:'Coffee, comfort food and the city at your feet. Discover 14beans in Aizawl.',type:'website',...(site?{images:['/images/night.jpg']}: {})},
+ robots:{index:false,follow:false}
 };
-export default function RootLayout({children}) {
-  return <html lang="en"><body>{children}</body></html>;
-}
+export default function RootLayout({children}){return <html lang="en"><body>{children}</body></html>}
